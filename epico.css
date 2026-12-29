@@ -1,0 +1,41 @@
+.pages-nav{flex-wrap:wrap;right:76px}
+.azione{margin-top:14px;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:30px;padding:12px 22px;font:inherit;cursor:pointer}
+
+#undici{padding:0;background:#000;overflow:hidden}
+.film{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:130px}
+.fondo{position:absolute;inset:0;filter:brightness(.5)}
+.parola{position:relative;margin:0;padding:0 24px;max-width:540px;font:600 1.5rem/1.45 Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 2px 14px #000}
+.parola.entra{animation:dolce .9s ease}
+@keyframes dolce{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#undici .page-x{z-index:2}
+.rivedi{position:absolute;top:2px;right:70px;z-index:2;font-size:.75rem;padding:8px 14px}
+
+.tavola{display:block;width:min(100%,380px,42vh);margin:0 auto;overflow:visible;cursor:pointer;filter:drop-shadow(0 20px 40px #000)}
+.tavola .vuoto{fill:none;stroke:rgba(232,216,156,.3);stroke-width:1.5}
+.bordo{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1.5;transition:opacity 1.5s}
+.messo{animation:posa .45s ease;transform-box:fill-box;transform-origin:center}
+.tavola.no{animation:no .35s}
+.finita .bordo,.finita .vuoto{opacity:0}
+.vassoio{display:flex;justify-content:center;gap:6px;max-width:380px;min-height:84px;margin:0 auto}
+.pezzo{width:84px;height:84px;padding:0;background:none;border:0;cursor:pointer;transition:transform .25s}
+.pezzo svg{width:100%;height:100%;filter:drop-shadow(0 4px 6px #000)}
+.pezzo.scelto{transform:scale(1.18) rotate(-4deg)}
+.pezzo.scelto .bordo{stroke:var(--gold);stroke-width:4}
+.stato{color:var(--gold);letter-spacing:2px;margin:12px 0}
+@keyframes posa{from{transform:scale(1.35);filter:brightness(1.8)}}
+@keyframes no{25%,75%{transform:translateX(-5px)}50%{transform:translateX(5px)}}
+
+/* finale */
+.tavola.finita{animation:onda 1.4s ease}
+@keyframes onda{45%{transform:scale(1.07);filter:drop-shadow(0 0 40px var(--gold))}}
+.festa{position:fixed;inset:0;z-index:125;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:rgba(3,3,5,.88);text-align:center;cursor:pointer;animation:appare .6s ease}
+.festa b{font-size:clamp(9rem,45vw,16rem);line-height:1;color:var(--gold);text-shadow:0 0 60px rgba(232,216,156,.8);animation:esplodi 1.2s cubic-bezier(.2,1.6,.4,1),batte 1.4s 1.2s infinite}
+.festa p{font-size:1.5rem;font-weight:300;margin:16px 0}
+.festa small{color:var(--muted)}
+.anelli i{position:absolute;left:50%;top:50%;width:200px;height:200px;margin:-100px;border:1px solid var(--gold);border-radius:50%;opacity:0;animation:anello 2.4s ease-out infinite}
+.anelli i:nth-child(2){animation-delay:.8s}
+.anelli i:nth-child(3){animation-delay:1.6s}
+@keyframes appare{from{opacity:0}}
+@keyframes esplodi{from{transform:scale(0) rotate(-180deg);opacity:0}}
+@keyframes batte{15%{transform:scale(1.12)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
+@keyframes anello{from{transform:scale(.3);opacity:.9}to{transform:scale(4);opacity:0}}
