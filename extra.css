@@ -1,0 +1,27 @@
+#fx{z-index:130}
+.pages-nav{position:fixed;left:14px;bottom:20px;z-index:110;display:none;gap:8px}
+.music-btn.show ~ .pages-nav{display:flex}
+.pages-nav button{background:rgba(10,10,14,.8);border:1px solid rgba(232,216,156,.35);color:var(--gold);border-radius:30px;padding:12px 15px;font:inherit;font-size:.75rem;cursor:pointer}
+.page{position:fixed;inset:0;z-index:120;overflow-y:auto;padding:60px 18px 90px;text-align:center;background:radial-gradient(circle at 50% 40%,#15132a,#030305 70%);opacity:0;visibility:hidden;transform:scale(1.08);transition:.6s}
+.page.open{opacity:1;visibility:visible;transform:none}
+.page h2{font-weight:200;font-size:1.9rem;margin:0}
+.page-sub{color:var(--muted)}
+.page-x{position:absolute;top:10px;right:14px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+.sky{position:relative;max-width:520px;margin:20px auto}
+.sky svg{position:relative;display:block;width:100%}
+.sky-photo{position:absolute;left:30%;top:28%;width:40%;aspect-ratio:1;object-fit:cover;border-radius:50%;opacity:0;transition:.6s;box-shadow:0 0 40px rgba(232,216,156,.4)}
+.sky-photo.show{opacity:1}
+.sky line{stroke:var(--gold);stroke-width:.2;opacity:0;transition:opacity 1s}
+.sky line.on{opacity:.8}
+.star{cursor:pointer;fill:#fff;opacity:.45}
+.star .hit{fill:transparent}
+.star.on{fill:var(--gold);opacity:1;filter:drop-shadow(0 0 1px var(--gold))}
+.done svg{filter:drop-shadow(0 0 12px rgba(232,216,156,.7))}
+.sky-msg{color:var(--gold);letter-spacing:2px;min-height:3em}
+.mail{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:640px;margin:30px auto}
+.env{height:200px;background:none;border:0;padding:0;perspective:900px;cursor:pointer;color:#fff;font:inherit}
+.env-in{display:block;position:relative;height:100%;transform-style:preserve-3d;transition:transform .8s}
+.env.flip .env-in{transform:rotateY(180deg)}
+.env-f,.env-b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;border-radius:18px;border:1px solid rgba(232,216,156,.3);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.env-f{color:var(--gold);background:linear-gradient(160deg,transparent 49.5%,rgba(232,216,156,.25) 50%,transparent 50.5%),linear-gradient(200deg,transparent 49.5%,rgba(232,216,156,.25) 50%,transparent 50.5%),#0c0b14}
+.env-b{transform:rotateY(180deg);background:#17152a;font-size:.88rem;line-height:1.55}

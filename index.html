@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>365 Days // Entanglement</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extra.css">
 </head>
 <body>
 
@@ -31,6 +32,9 @@
     </svg>
 
     <canvas id="cosmos"></canvas>
+    <canvas id="fx"></canvas>
+    <div id="progress"></div>
+    <button class="music-btn" id="music-btn" aria-label="Musica on/off"><i></i><i></i><i></i></button>
 
     <!-- AUDIO CONTINUO (WONDERWALL) -->
     <audio id="bg-music" loop>
@@ -70,6 +74,18 @@
             </div>
         </section>
 
+        <!-- CONTATORE LIVE -->
+        <section class="live">
+            <span class="tag">Adesso, in diretta</span>
+            <h2 class="section-title">Insieme da</h2>
+            <div class="live-grid">
+                <div class="live-box"><b id="c-d">0</b><span>Giorni</span></div>
+                <div class="live-box"><b id="c-h">00</b><span>Ore</span></div>
+                <div class="live-box"><b id="c-m">00</b><span>Minuti</span></div>
+                <div class="live-box"><b id="c-s">00</b><span>Secondi</span></div>
+            </div>
+        </section>
+
         <!-- GALLERIA DEI 12 MESI -->
         <section>
             <div class="gallery-header">
@@ -96,6 +112,14 @@
                 <div class="photo-card"><div class="img-box"><img src="11.jpg" alt="UNDICESIMO MESE"></div><div class="card-meta"><span class="month-num">NOVEMBER</span><span class="month-emblem"><svg class="icon-svg"><use href="#svg-bear"/></svg></span></div></div>
                 <div class="photo-card"><div class="img-box"><img src="12.jpg" alt="DODICESIMO MESE"></div><div class="card-meta"><span class="month-num">DECEMBER</span><span class="month-emblem"><svg class="icon-svg icon-heart-solid" style="width:14px;height:14px;"><use href="#svg-heart"/></svg></span></div></div>
             </div>
+        </section>
+
+        <!-- ENTANGLEMENT INTERATTIVO -->
+        <section class="physics-box">
+            <span class="tag">Entanglement</span>
+            <h2 class="section-title">Due punti, un solo destino</h2>
+            <canvas id="ent"></canvas>
+            <p class="physics-desc">Muovi uno dei due: <span class="highlight-white">l'altro risponde all'istante</span>, da qualunque distanza.</p>
         </section>
 
         <!-- LETTERA FINALE (LA TUA VERSIONE) -->
@@ -147,6 +171,15 @@
 
     </main>
 
+    <div id="lightbox">
+        <button class="lb-x" aria-label="Chiudi">&times;</button>
+        <button class="lb-nav lb-prev" aria-label="Precedente">&lsaquo;</button>
+        <img alt="">
+        <button class="lb-nav lb-next" aria-label="Successiva">&rsaquo;</button>
+        <div class="lb-cap"></div>
+    </div>
+
     <script src="script.js"></script>
+    <script src="extra.js"></script>
 </body>
 </html>
